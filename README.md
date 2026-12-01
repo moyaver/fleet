@@ -4,6 +4,8 @@
 [![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/moyaver/fleet?include_prereleases&label=release)](https://github.com/moyaver/fleet/releases)
 
+> **Archived experiment.** I built Fleet to explore self-hosted Maestro E2E test observability in CI and have since shelved it. Kept public for reference (including the [comparative diagnosis study](research/10-comparative-diagnosis-study.md) and benchmarks).
+
 Fleet is the home for your mobile end-to-end tests. Run them in your own CI, watch them live, and keep every failure's evidence and history in one place. Next, it groups results by app build and lets you choose what runs.
 
 > **Self-hosted alpha today; no hosted tier yet. Android today; iOS next.**
